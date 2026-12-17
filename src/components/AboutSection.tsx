@@ -24,7 +24,7 @@ export function AboutSection({ t }: AboutSectionProps) {
           <div className="lg:col-span-6 grid grid-cols-12 gap-3 sm:gap-4 min-h-[260px] sm:min-h-[340px]">
             <div className="col-span-7 rounded-xl overflow-hidden bg-[#211A14] border border-[#68452F]/30">
               <SafeImage
-                src="/images/gallery-interior.jpg"
+                src="./images/gallery-interior.jpg"
                 alt="Warm interior of The Roastery café with walnut tables and amber pendant lights"
                 loading="eager"
                 className="w-full h-full object-cover"
@@ -33,7 +33,7 @@ export function AboutSection({ t }: AboutSectionProps) {
             <div className="col-span-5 grid grid-rows-2 gap-3 sm:gap-4">
               <div className="rounded-xl overflow-hidden bg-[#211A14] border border-[#68452F]/30">
                 <SafeImage
-                  src="/images/gallery-beans.jpg"
+                  src="./images/gallery-beans.jpg"
                   alt="Freshly roasted Ethiopian coffee beans in a copper cooling tray"
                   loading="eager"
                   className="w-full h-full object-cover"
@@ -41,7 +41,7 @@ export function AboutSection({ t }: AboutSectionProps) {
               </div>
               <div className="rounded-xl overflow-hidden bg-[#211A14] border border-[#68452F]/30">
                 <SafeImage
-                  src="/images/gallery-table.jpg"
+                  src="./images/gallery-table.jpg"
                   alt="Hand-poured coffee carafe beside a warm honey cinnamon latte"
                   loading="eager"
                   className="w-full h-full object-cover"

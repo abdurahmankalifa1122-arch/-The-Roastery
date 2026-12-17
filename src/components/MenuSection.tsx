@@ -542,7 +542,7 @@ export function MenuSection({
             <div className="grid grid-cols-[1.15fr_0.85fr] lg:grid-cols-1 items-stretch">
               <div className="relative h-full min-h-[200px] lg:h-[215px] order-2 lg:order-1 overflow-hidden">
                 <SafeImage
-                  src="/images/pistachio-latte-vertical.jpg"
+                  src="./images/pistachio-latte-vertical.jpg"
                   alt={seasonal.name[lang]}
                   loading="eager"
                   className="w-full h-full object-cover object-[50%_58%]"

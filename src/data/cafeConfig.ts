@@ -142,7 +142,7 @@ export const CAFE_CONFIG = {
   gallery: [
     {
       id: 'interior',
-      src: '/images/gallery-interior.jpg',
+      src: './images/gallery-interior.jpg',
       alt: {
         en: 'Warm walnut tables, leather seating, and amber pendant lights inside The Roastery café',
         am: 'በዘ ሮስተሪ ካፌ ውስጥ ያሉ የእንጨት ጠረጴዛዎች፣ የቆዳ ወንበሮች እና ሞቅ ያለ መብራት',
@@ -155,7 +155,7 @@ export const CAFE_CONFIG = {
     },
     {
       id: 'beans',
-      src: '/images/gallery-beans.jpg',
+      src: './images/gallery-beans.jpg',
       alt: {
         en: 'Freshly roasted Ethiopian coffee beans resting inside a brushed copper cooling tray',
         am: 'በመዳብ ማቀዝቀዣ ውስጥ የተቆሉ ትኩስ የኢትዮጵያ ቡና ፍሬዎች',
@@ -168,7 +168,7 @@ export const CAFE_CONFIG = {
     },
     {
       id: 'pour',
-      src: '/images/flat-white.jpg',
+      src: './images/flat-white.jpg',
       alt: {
         en: 'Steaming matte forest-green cup filled with silky rosetta latte art',
         am: 'በጥቁር አረንጓዴ ኩባያ ውስጥ የቀረበ ሞቅ ያለ ላቴ አርት',
@@ -181,7 +181,7 @@ export const CAFE_CONFIG = {
     },
     {
       id: 'cake',
-      src: '/images/chocolate-cake.jpg',
+      src: './images/chocolate-cake.jpg',
       alt: {
         en: 'Layered dark chocolate ganache cake garnished with fresh berries on a stoneware plate',
         am: 'በትኩስ ፍራፍሬዎች ያጌጠ ባለ ብዙ ንብርብር የቸኮሌት ኬክ',
@@ -194,7 +194,7 @@ export const CAFE_CONFIG = {
     },
     {
       id: 'table',
-      src: '/images/gallery-table.jpg',
+      src: './images/gallery-table.jpg',
       alt: {
         en: 'Hand-poured glass coffee carafe paired with a spiced honey cinnamon latte on a walnut table',
         am: 'የብርጭቆ ፖር-ኦቨር ቡና እና የማር ቀረፋ ላቴ በእንጨት ጠረጴዛ ላይ',
@@ -206,7 +206,7 @@ export const CAFE_CONFIG = {
     },
     {
       id: 'croissants',
-      src: '/images/croissant.jpg',
+      src: './images/croissant.jpg',
       alt: {
         en: 'Two golden flaky butter croissants served on a matte stoneware plate',
         am: 'በሴራሚክ ሳህን ላይ የቀረቡ ሁለት ወርቃማ የቅቤ ክሮሳንቶች',

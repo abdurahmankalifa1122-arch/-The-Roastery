@@ -22,7 +22,7 @@ export function Hero({ lang, t, status, onExploreMenu }: HeroProps) {
       <div className="hidden lg:block relative max-w-[1440px] mx-auto">
         <div className="relative min-h-[450px] xl:min-h-[490px] flex items-center overflow-hidden">
           <SafeImage
-            src="/images/hero-roastery.jpg"
+            src="./images/hero-roastery.jpg"
             alt="A matte deep forest-green ceramic cup filled with steaming rosetta latte art beside freshly roasted Ethiopian coffee beans in a burlap sack on dark walnut wood"
             loading="eager"
             fetchPriority="high"
@@ -72,7 +72,7 @@ export function Hero({ lang, t, status, onExploreMenu }: HeroProps) {
       <div className="lg:hidden relative">
         <div className="relative h-[300px] sm:h-[360px] w-full overflow-hidden">
           <SafeImage
-            src="/images/hero-roastery.jpg"
+            src="./images/hero-roastery.jpg"
             alt="Steaming matte green cup of rosetta latte art beside freshly roasted Ethiopian coffee beans"
             loading="eager"
             fetchPriority="high"
