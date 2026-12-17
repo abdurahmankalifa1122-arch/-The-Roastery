@@ -1,0 +1,8 @@
+{
+  "name": "The Roastery",
+  "description": "An editorial specialty coffee digital menu and café showcase for The Roastery, featuring bilingual English and Amharic browsing, seasonal drinks, and table-side QR hospitality.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
